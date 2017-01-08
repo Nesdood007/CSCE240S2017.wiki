@@ -7,6 +7,6 @@
 
 *Coming Soon*
 
-##Other Stuff
+##Helpful Links
 
-*Also Coming Soon...*
+[C++ Resources](http://www.cplusplus.com/)
