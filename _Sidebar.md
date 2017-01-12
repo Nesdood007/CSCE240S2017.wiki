@@ -9,6 +9,6 @@
 
 ##Helpful Links
 
-[[Connecting to the Linux Lab Remotely | Connecting-to-the-Linux-Lab-over-SSH]]
+[[Connecting to the Linux Lab Remotely | Remote-login]]
 
 [C++ Resources](http://www.cplusplus.com/)
