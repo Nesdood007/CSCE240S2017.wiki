@@ -40,3 +40,5 @@ Download the PuTTY Executable from [their website](http://www.chiark.greenend.or
 ##4. Extra Things
 
 --> SCP, X forwarding
+
+-->[NOTE: Add some Pictures]
