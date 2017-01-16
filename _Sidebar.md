@@ -3,7 +3,11 @@
 
 [Supplimental Instruction Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
 
-##Example Code and Tutorials
+##Tutorials
+
+*Coming Soon!!*
+
+##Example Code
 
 [[Hello World Program | Hello-World-Program]]
 
