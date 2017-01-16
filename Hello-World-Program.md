@@ -27,7 +27,7 @@ int main () {
 
 **`cout << "Hello World" << endl;`** prints out the text "Hello World" to the terminal. `cout` is the output stream that is written to the stream, so in order to send something to that stream, you need to use angles brackets "<<" to route something there. `endl` is another way of adding a new line to the terminal output.
 
-**`return `** Returns zero and hands control above the main function, which in this case ends the program.
+**`return 0;`** Returns zero and hands control above the main function, which in this case ends the program.
 
 ## The Difference between Java and C++
 
