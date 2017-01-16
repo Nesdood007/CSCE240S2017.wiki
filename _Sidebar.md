@@ -5,15 +5,13 @@
 
 ##Tutorials
 
-*Coming Soon!!*
+[[Connecting to the Linux Lab Remotely | Remote-login]]
 
 ##Example Code
 
 [[Hello World Program | Hello-World-Program]]
 
 ##Helpful Links
-
-[[Connecting to the Linux Lab Remotely | Remote-login]]
 
 [C++ Resources](http://www.cplusplus.com/)
 
