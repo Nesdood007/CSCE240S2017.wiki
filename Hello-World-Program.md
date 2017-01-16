@@ -1,5 +1,5 @@
-#Writing Your First C++ Program
-##The Hello World Example
+# Writing Your First C++ Program
+## The Hello World Example
 
 In order to introduce you to programming in C++, we are going to start with a very simple program that prints the words *Hello World* to the Standard Output of the Terminal.
 
@@ -23,11 +23,14 @@ int main () {
 
 **`using namespace std;`** imports the functions and public variables from the *std* namespace so that one can type statements like `cout` versus `std::cout` and have it behave the same way. More on that later.
 
-**`int main ()`** is the Main Function header, which returns an int. Some Main function headers also look like `int main(
+**`int main ()`** is the Main Function header, which returns an int. Some Main function headers take in Character Arrays for Arguments. More on that later.
 
+**`cout << "Hello World" << endl;`** prints out the text "Hello World" to the terminal. `cout` is the output stream that is written to the stream, so in order to send something to that stream, you need to use angles brackets "<<" to route something there. `endl` is another way of adding a new line to the terminal output.
 
+**'return 0'** Returns zero and hands control above the main function, which in this case ends the program.
 
+## The Difference between Java and C++
 
---> Explain Difference from Java
+--> Some things similar, but others vastly different.
 
 --> 
