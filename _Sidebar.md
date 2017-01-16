@@ -12,3 +12,5 @@
 [[Connecting to the Linux Lab Remotely | Remote-login]]
 
 [C++ Resources](http://www.cplusplus.com/)
+
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
