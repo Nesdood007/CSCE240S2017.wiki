@@ -13,6 +13,8 @@
 
 ##Helpful Links
 
+[Class Site](https://cse.sc.edu/~jtang/CSE240S17/)
+
 [C++ Resources](http://www.cplusplus.com/)
 
 [CEC Login Page](https://cse.sc.edu/user/login?destination=node)
