@@ -15,4 +15,8 @@
 
 [C++ Resources](http://www.cplusplus.com/)
 
+[CEC Login Page](https://cse.sc.edu/user/login?destination=node)
+
+[Using SSH and PuTTY](https://cse.sc.edu/resources/remote_login.html)
+
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
