@@ -31,6 +31,4 @@ int main () {
 
 ## The Difference between Java and C++
 
---> Some things similar, but others vastly different.
-
---> 
+The hello world program in Java is similar, however there are many differences between Java code and C++ code. For instance, the method of printing out text to the console in Java uses `System.out.print()` whereas C++ uses `cout`, and the `<iostream>` library must be included. Do not expect Java code to work in C++ at all.
