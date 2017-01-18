@@ -12,3 +12,5 @@ For Helpful Links, check the Sidebar -->
 [SI Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
 
 ![xkcd real programmers](https://imgs.xkcd.com/comics/real_programmers.png)
+
+![xkcd fixing problems](https://www.explainxkcd.com/wiki/images/1/1c/fixing_problems.png)
