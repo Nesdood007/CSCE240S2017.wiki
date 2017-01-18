@@ -10,3 +10,5 @@ For Helpful Links, check the Sidebar -->
 [SI Meeting Times](https://calendar.google.com/calendar/embed?src=6icuhcr7k1eg4ohsbpj9kfk5no%40group.calendar.google.com&ctz=America/New_York)
 
 [SI Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
+
+![xkcd real programmers](https://imgs.xkcd.com/comics/real_programmers.png)
