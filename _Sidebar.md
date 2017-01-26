@@ -13,6 +13,8 @@
 
 [[Conditional Statements | Conditional-Statements]]
 
+[[Loops | Loops]]
+
 ##Helpful Links
 
 [Class Site](https://cse.sc.edu/~jtang/CSE240S17/)
