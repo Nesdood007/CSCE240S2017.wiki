@@ -3,7 +3,7 @@
 
 [Supplimental Instruction Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
 
-[Worksheets](https://github.com/Nesdood007/CSCE240S2017/tree/master/Worksheets/)
+[[Worksheets | Worksheets]]
 
 ##Tutorials
 
