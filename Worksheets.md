@@ -1,5 +1,7 @@
 #List of all posted Worksheets
 
+Some solutions can be found in the Worksheets directory.
+
 [Worksheet Directory](https://github.com/Nesdood007/CSCE240S2017/tree/master/Worksheets/)
 
 - - - -
