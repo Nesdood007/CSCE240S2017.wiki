@@ -11,5 +11,5 @@ If you don't see a worksheet posted on this page, look in the repository using t
  * [Solutions](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/1/ws1solution.pdf)
 * [Exam Review 1](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/ExamReview1/examreview1.pdf) - Contains all things that could be on Exam 1
  * [Solutions](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/ExamReview1/examreview1.solutions.pdf)
-* [Worksheet 2](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/2/ws2.pdf)
+* [Worksheet 2](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/2/ws2.pdf) - Contains Examples on Functions using multiple .C and .h files
  * [Solutions](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/2/ws2solution.pdf)
