@@ -1,6 +1,6 @@
 #List of all posted Worksheets
 
-Some solutions can be found in the Worksheets directory.
+If you don't see a worksheet posted on this page, look in the repository using the link below:
 
 [Worksheet Directory](https://github.com/Nesdood007/CSCE240S2017/tree/master/Worksheets/)
 
@@ -11,3 +11,5 @@ Some solutions can be found in the Worksheets directory.
  * [Solutions](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/1/ws1solution.pdf)
 * [Exam Review 1](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/ExamReview1/examreview1.pdf) - Contains all things that could be on Exam 1
  * [Solutions](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/ExamReview1/examreview1.solutions.pdf)
+* [Worksheet 2](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/2/ws2.pdf)
+ * [Solutions](https://github.com/Nesdood007/CSCE240S2017/blob/master/Worksheets/2/ws2solution.pdf)
