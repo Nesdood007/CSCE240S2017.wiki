@@ -9,6 +9,8 @@
 
 [[Connecting to the Linux Lab Remotely | Remote-login]]
 
+[[Makefile | Makefile-Examples]]
+
 ##Example Code
 
 [[Hello World Program | Hello-World-Program]]
