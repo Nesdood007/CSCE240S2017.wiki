@@ -9,7 +9,7 @@
 
 [[Connecting to the Linux Lab Remotely | Remote-login]]
 
-[[Makefile | Makefile-Examples]]
+[[Makefiles | Makefile-Examples]]
 
 ##Example Code
 
