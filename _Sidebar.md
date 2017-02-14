@@ -19,6 +19,8 @@
 
 [[Loops | Loops]]
 
+[[Makefile | Makefile]]
+
 ##Helpful Links
 
 [Class Site](https://cse.sc.edu/~jtang/CSE240S17/)
