@@ -17,4 +17,4 @@ For Helpful Links, check the Sidebar -->
 
 ![xkcd fixing problems](https://www.explainxkcd.com/wiki/images/1/1c/fixing_problems.png)
 
-![Memory Management](https://drive.google.com/open?id=0BwmErUlnUSADLW1aYWRyQWxZTm8)
+![Memory Management](https://lh3.google.com/u/0/d/0BwmErUlnUSADLW1aYWRyQWxZTm8=w1366-h638-iv1)
