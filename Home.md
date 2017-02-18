@@ -16,3 +16,5 @@ For Helpful Links, check the Sidebar -->
 ![xkcd real programmers](https://imgs.xkcd.com/comics/real_programmers.png)
 
 ![xkcd fixing problems](https://www.explainxkcd.com/wiki/images/1/1c/fixing_problems.png)
+
+![Memory Management](https://drive.google.com/open?id=0BwmErUlnUSADLW1aYWRyQWxZTm8)
