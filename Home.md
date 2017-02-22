@@ -4,6 +4,8 @@ Here you will find tutorials and examples for C++.
 
 For Helpful Links, check the Sidebar -->
 
+Note that on the class site, you can change https://cse.sc.edu/~jtang/CSE240S17/SlidesX.pdf to a value ranging from 1 to 7.
+
 ***
 
 ##Helpful Links
