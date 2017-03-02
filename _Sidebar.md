@@ -27,6 +27,8 @@
 
 [Online C++ Compiler](http://cpp.sh/)
 
+[Download a part of the Repository](https://minhaskamal.github.io/DownGit/#/home)
+
 [CEC Login Page](https://cse.sc.edu/user/login?destination=node)
 
 [Using SSH and PuTTY](https://cse.sc.edu/resources/remote_login.html)
