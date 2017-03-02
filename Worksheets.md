@@ -4,6 +4,8 @@ If you don't see a worksheet posted on this page, look in the repository using t
 
 [Worksheet Directory](https://github.com/Nesdood007/CSCE240S2017/tree/master/Worksheets/)
 
+If you want to download the code for a worksheet, use [DownGit](https://minhaskamal.github.io/DownGit/#/home)
+
 - - - -
 ##You can find all worksheets in .pdf format here
 
