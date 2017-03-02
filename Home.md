@@ -21,4 +21,4 @@ You can also download a part of the repository: [DownGit](https://minhaskamal.gi
 
 ![xkcd fixing problems](https://www.explainxkcd.com/wiki/images/1/1c/fixing_problems.png)
 
-![Memory Management](https://lh3.google.com/u/0/d/0BwmErUlnUSADLW1aYWRyQWxZTm8=w1366-h638-iv1)
+![Memory Management](https://github.com/Nesdood007/CSCE240S2017/blob/master/docs/img/rdOOq78.jpg)
