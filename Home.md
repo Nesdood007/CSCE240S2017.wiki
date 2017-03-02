@@ -6,6 +6,8 @@ For Helpful Links, check the Sidebar -->
 
 Note that on the class site, you can change https://cse.sc.edu/~jtang/CSE240S17/SlidesX.pdf to a value ranging from 1 to 7.
 
+You can also download a part of the repository: [DownGit](https://minhaskamal.github.io/DownGit/#/home)
+
 ***
 
 ##Helpful Links
