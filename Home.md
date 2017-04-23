@@ -1,4 +1,4 @@
-#Welcome to the CSCE240S2017 SI wiki!
+# Welcome to the CSCE240S2017 SI wiki!
 
 Here you will find tutorials and examples for C++.
 
@@ -10,7 +10,7 @@ You can also download a part of the repository: [DownGit](https://minhaskamal.gi
 
 ***
 
-##Helpful Links
+## Helpful Links
 [SI Meeting Times](https://calendar.google.com/calendar/embed?src=6icuhcr7k1eg4ohsbpj9kfk5no%40group.calendar.google.com&ctz=America/New_York)
 
 [SI Site](https://sites.google.com/site/uscsupplementalinstruction/home/csce-240/001)
