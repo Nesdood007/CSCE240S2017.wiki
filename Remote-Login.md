@@ -1,11 +1,11 @@
-#Connecting to the Linux Lab
+# Connecting to the Linux Lab
 
 In order to connect to the Linux lab,you must have dual authentication enabled on your University Account. This is for your own protection so that only you have access to your login for the Linux lab.
 
 [CEC Login Page](https://cse.sc.edu/user/login?destination=node)
 [CEC Remote Login Page](https://cse.sc.edu/resources/remote_login.html)
 
-##1. Setting Up Dual Authentication
+## 1. Setting Up Dual Authentication
 Visit [my.sc.edu](https://my.sc.edu) and scroll down to ["Manage My IDs and Passwords"](https://my.sc.edu/apps/id/index) Under the "Personal" section.
 
 You will then Log In with your VIPID and associated password.
@@ -18,11 +18,11 @@ To test the Multi-factor Authentication, use the conveniently located "Test Auth
 
 If you have trouble setting this up, visit the Help Desk in Swearingen 1D35
 
-##2. Using the SSH client
+## 2. Using the SSH client
 
 If you are a Windows user, see below. Otherwise, skip to section 2.2
 
-###2.1: For Windows users:
+### 2.1: For Windows users:
 
 In order to connect to another computer via SSH, you will need to install a program. If you took CSCE215, you will already have a program that does this (but it is a little clunky).
 
@@ -30,15 +30,15 @@ Download the PuTTY Executable from [their website](http://www.chiark.greenend.or
 
 -->Configuration
 
-###2.2: For MacOSX/Linux users:
+### 2.2: For MacOSX/Linux users:
 
 -->ssh command
 
-##3. Login
+## 3. Login
 
 --> Login to the Linux Lab
 
-##4. Extra Things
+## 4. Extra Things
 
 --> SCP, X forwarding
 
